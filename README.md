@@ -10,4 +10,4 @@ Official Privacy Policy and Support pages for the **RoomSca** app.
 Available in English, Vietnamese, and French.
 
 ## Contact
-For questions or support regarding RoomSca, please contact: `nguyenaquanle03@gmail.com`
+For questions or support regarding RoomSca, please contact: `roomsca.support@gmail.com`
